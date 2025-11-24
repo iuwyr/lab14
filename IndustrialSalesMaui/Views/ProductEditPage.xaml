@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="IndustrialSalesMaui.Views.ProductEditPage"
+             Title="Продукт">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="12">
+
+            <Entry x:Name="NameEntry"
+                   Placeholder="Название" />
+
+            <Entry x:Name="ArticleEntry"
+                   Placeholder="Артикул" />
+
+            <Entry x:Name="PriceEntry"
+                   Placeholder="Цена"
+                   Keyboard="Numeric" />
+
+            <Entry x:Name="UnitEntry"
+                   Placeholder="Ед. изм. (шт, кг, м...)" />
+
+            <HorizontalStackLayout Spacing="10"
+                                   Margin="0,20,0,0">
+                <Button Text="Сохранить"
+                        Clicked="OnSaveClicked" />
+
+                <Button x:Name="DeleteButton"
+                        Text="Удалить"
+                        BackgroundColor="Red"
+                        TextColor="White"
+                        Clicked="OnDeleteClicked" />
+            </HorizontalStackLayout>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

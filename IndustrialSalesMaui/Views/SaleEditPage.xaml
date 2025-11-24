@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="IndustrialSalesMaui.Views.SaleEditPage"
+             Title="Продажа">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="12">
+
+            <DatePicker x:Name="DatePicker" />
+
+            <Picker x:Name="CustomerPicker"
+                    Title="Покупатель"
+                    ItemDisplayBinding="{Binding Name}" />
+
+            <Picker x:Name="ProductPicker"
+                    Title="Продукция"
+                    ItemDisplayBinding="{Binding Name}"
+                    SelectedIndexChanged="OnProductChanged" />
+
+            <Entry x:Name="QuantityEntry"
+                   Placeholder="Количество"
+                   Keyboard="Numeric"
+                   TextChanged="OnQuantityChanged" />
+
+            <Label x:Name="TotalLabel"
+                   Text="Сумма: 0.00 ₽" />
+
+            <HorizontalStackLayout Spacing="10" Margin="0,20,0,0">
+                <Button Text="Сохранить" Clicked="OnSaveClicked" />
+                <Button x:Name="DeleteButton"
+                        Text="Удалить"
+                        BackgroundColor="Red"
+                        TextColor="White"
+                        Clicked="OnDeleteClicked" />
+            </HorizontalStackLayout>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
