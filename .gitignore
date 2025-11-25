@@ -1,0 +1,69 @@
+# Build Results
+/bin/
+/obj/
+
+# MAUI build folders
+**/Resources/Raw/*
+**/Platforms/Android/
+**/Platforms/iOS/
+**/Platforms/MacCatalyst/
+**/Platforms/Tizen/
+
+# User-specific files
+*.user
+*.userosscache
+*.suo
+
+# IDE settings
+.vs/
+*.csproj.user
+
+# Logs
+*.log
+
+# NuGet
+packages/
+*.nupkg
+*.snupkg
+.nuget/
+
+# Backup files
+*.tmp
+*.bak
+*.cache
+*.config
+
+# SQLite local database
+*.db3
+*.db
+*.sqlite
+
+# Publish output
+/bin/Release/
+/bin/Debug/
+
+# Other
+*.DS_Store
+
+
+# Remove accidental JDK/SDK paths
+**/workjdk/
+**/jdk/
+**/Android/
+**/Platforms/Android/
+**/Platforms/iOS/
+
+# MAUI system directories
+bin/
+obj/
+.vs/
+*.db
+*.db3
+*.apk
+*.aab
+
+# temp
+*.zip
+*.cache
+*.tmp
+*.log

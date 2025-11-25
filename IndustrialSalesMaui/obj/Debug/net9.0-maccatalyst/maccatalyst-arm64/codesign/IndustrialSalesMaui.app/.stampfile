@@ -1,1 +1,0 @@
--v --force --timestamp=none --sign - --entitlements /Users/antonenin/VSCode/SEM3/lab14/IndustrialSalesMaui/obj/Debug/net9.0-maccatalyst/maccatalyst-arm64/Entitlements.xcent /Users/antonenin/VSCode/SEM3/lab14/IndustrialSalesMaui/bin/Debug/net9.0-maccatalyst/maccatalyst-arm64/IndustrialSalesMaui.app
